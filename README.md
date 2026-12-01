@@ -55,7 +55,7 @@ const jaenster = {
 
 | Repo | What it does |
 |-|-|
-| [**redivivus**](https://github.com/jaenster/redivivus) ⭐83 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
+| [**redivivus**](https://github.com/jaenster/redivivus) ⭐87 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
 | [**jaenster-kolbot**](https://github.com/jaenster/jaenster-kolbot) ⭐41 | Diablo II botting framework |
 | [**d2-dedicated-server**](https://github.com/jaenster/d2-dedicated-server) ⭐37 | Self-hosted cloud-native D2 1.14d realm + game server in Zig (modern PvPGN) |
 | [**libd2**](https://github.com/jaenster/libd2) ⭐28 | A Zig reimplementation of the deterministic Diablo II 1.14d engine core |
@@ -102,7 +102,7 @@ _Also starred:_
 
 | Repo | What it does |
 |-|-|
-| [**setup-msvc**](https://github.com/jaenster/setup-msvc) ⭐3 | Set up a historical MSVC toolchain (6.0 to 2010) in CI, keyed on the exact cl.exe build. For byte-matching de… |
+| [**setup-msvc**](https://github.com/jaenster/setup-msvc) ⭐4 | Set up a historical MSVC toolchain (6.0 to 2010) in CI, keyed on the exact cl.exe build. For byte-matching de… |
 | [**claude-hooks**](https://github.com/jaenster/claude-hooks) ⭐2 | Claude Code hooks for git hygiene, code quality, and AI-assistant guardrails |
 <!-- STARRED:apps:END -->
 
