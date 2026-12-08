@@ -102,7 +102,7 @@ _Also starred:_
 
 | Repo | What it does |
 |-|-|
-| [**setup-msvc**](https://github.com/jaenster/setup-msvc) ⭐4 | Set up a historical MSVC toolchain (6.0 to 2010) in CI, keyed on the exact cl.exe build. For byte-matching de… |
+| [**setup-msvc**](https://github.com/jaenster/setup-msvc) ⭐5 | Set up a historical MSVC toolchain (6.0 to 2010) in CI, keyed on the exact cl.exe build. For byte-matching de… |
 | [**claude-hooks**](https://github.com/jaenster/claude-hooks) ⭐2 | Claude Code hooks for git hygiene, code quality, and AI-assistant guardrails |
 <!-- STARRED:apps:END -->
 
