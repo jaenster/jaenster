@@ -55,7 +55,7 @@ const jaenster = {
 
 | Repo | What it does |
 |-|-|
-| [**redivivus**](https://github.com/jaenster/redivivus) ⭐101 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
+| [**redivivus**](https://github.com/jaenster/redivivus) ⭐107 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
 | [**jaenster-kolbot**](https://github.com/jaenster/jaenster-kolbot) ⭐41 | Diablo II botting framework |
 | [**d2-dedicated-server**](https://github.com/jaenster/d2-dedicated-server) ⭐39 | Self-hosted cloud-native D2 1.14d realm + game server in Zig (modern PvPGN) |
 | [**libd2**](https://github.com/jaenster/libd2) ⭐29 | A Zig reimplementation of the deterministic Diablo II 1.14d engine core |
@@ -110,7 +110,7 @@ _Also starred:_
 
 | Repo | What it does |
 |-|-|
-| [**puppeteer-mcp-claude**](https://github.com/jaenster/puppeteer-mcp-claude) ⭐48 | Browser automation for Claude, powered by Puppeteer |
+| [**puppeteer-mcp-claude**](https://github.com/jaenster/puppeteer-mcp-claude) ⭐49 | Browser automation for Claude, powered by Puppeteer |
 | [**ts-lsp-mcp**](https://github.com/jaenster/ts-lsp-mcp) ⭐3 | TypeScript language-server features as MCP tools |
 | [**remote-shell-mcp**](https://github.com/jaenster/remote-shell-mcp) ⭐3 | Persistent SSH, SFTP, port-forwarding & Docker over MCP |
 | [**ghidra-mcp**](https://github.com/jaenster/ghidra-mcp) ⭐2 | Ghidra reverse-engineering over MCP — headless daemon, OAuth 2.1, k8s |
