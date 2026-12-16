@@ -55,10 +55,10 @@ const jaenster = {
 
 | Repo | What it does |
 |-|-|
-| [**redivivus**](https://github.com/jaenster/redivivus) ⭐111 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
+| [**redivivus**](https://github.com/jaenster/redivivus) ⭐113 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
 | [**jaenster-kolbot**](https://github.com/jaenster/jaenster-kolbot) ⭐41 | Diablo II botting framework |
-| [**d2-dedicated-server**](https://github.com/jaenster/d2-dedicated-server) ⭐38 | Self-hosted cloud-native D2 1.14d realm + game server in Zig (modern PvPGN) |
-| [**libd2**](https://github.com/jaenster/libd2) ⭐28 | A Zig reimplementation of the deterministic Diablo II 1.14d engine core |
+| [**d2-dedicated-server**](https://github.com/jaenster/d2-dedicated-server) ⭐39 | Self-hosted cloud-native D2 1.14d realm + game server in Zig (modern PvPGN) |
+| [**libd2**](https://github.com/jaenster/libd2) ⭐29 | A Zig reimplementation of the deterministic Diablo II 1.14d engine core |
 | [**d2-clientless**](https://github.com/jaenster/d2-clientless) ⭐12 | Clientless D2 1.14d Battle.net client (BNCS/MCP/BNFTP/D2GS) in Zig |
 | [**d2inject**](https://github.com/jaenster/d2inject) ⭐8 | Diablo II injection tooling |
 | [**aether**](https://github.com/jaenster/aether) ⭐6 | The unseen layer between you and Diablo II |
@@ -69,7 +69,7 @@ _Also starred:_
 
 | Repo | What it does |
 |-|-|
-| [**blizzard-legacy-dl**](https://github.com/jaenster/blizzard-legacy-dl) ⭐4 | Download the legacy Blizzard games (Diablo II, StarCraft, Warcraft III) from Blizzard's own servers, without… |
+| [**blizzard-legacy-dl**](https://github.com/jaenster/blizzard-legacy-dl) ⭐5 | Download the legacy Blizzard games (Diablo II, StarCraft, Warcraft III) from Blizzard's own servers, without… |
 | [**d2-bnftp-archive**](https://github.com/jaenster/d2-bnftp-archive) ⭐4 | Archive of every file Blizzard's classic Battle.net servers serve over BNFTP |
 | [**d2mac-linux**](https://github.com/jaenster/d2mac-linux) ⭐4 | The 1.14d macOS Diablo II binary running natively on 32-bit Linux: Mach-O converted to ELF, Darwin/Carbon rei… |
 | [**D2OpenGL**](https://github.com/jaenster/D2OpenGL) ⭐3 | OpenGL renderer for Diablo II 1.14d on Windows, restored from the Mac build |
@@ -103,6 +103,7 @@ _Also starred:_
 | Repo | What it does |
 |-|-|
 | [**setup-msvc**](https://github.com/jaenster/setup-msvc) ⭐5 | Set up a historical MSVC toolchain (6.0 to 2010) in CI, keyed on the exact cl.exe build. For byte-matching de… |
+| [**claude-hooks**](https://github.com/jaenster/claude-hooks) ⭐2 | Claude Code hooks for git hygiene, code quality, and AI-assistant guardrails |
 <!-- STARRED:apps:END -->
 
 ### MCP servers for agentic llm's
