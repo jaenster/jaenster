@@ -55,10 +55,10 @@ const jaenster = {
 
 | Repo | What it does |
 |-|-|
-| [**redivivus**](https://github.com/jaenster/redivivus) ⭐141 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
+| [**redivivus**](https://github.com/jaenster/redivivus) ⭐152 | Diablo II 1.14d decompiled back into C++ source that builds into the working game |
 | [**d2-dedicated-server**](https://github.com/jaenster/d2-dedicated-server) ⭐43 | Self-hosted cloud-native D2 1.14d realm + game server in Zig (modern PvPGN) |
 | [**jaenster-kolbot**](https://github.com/jaenster/jaenster-kolbot) ⭐41 | Diablo II botting framework |
-| [**libd2**](https://github.com/jaenster/libd2) ⭐30 | A Zig reimplementation of the deterministic Diablo II 1.14d engine core |
+| [**libd2**](https://github.com/jaenster/libd2) ⭐31 | A Zig reimplementation of the deterministic Diablo II 1.14d engine core |
 | [**d2-clientless**](https://github.com/jaenster/d2-clientless) ⭐12 | Clientless D2 1.14d Battle.net client (BNCS/MCP/BNFTP/D2GS) in Zig |
 | [**d2inject**](https://github.com/jaenster/d2inject) ⭐8 | Diablo II injection tooling |
 | [**aether**](https://github.com/jaenster/aether) ⭐6 | The unseen layer between you and Diablo II |
